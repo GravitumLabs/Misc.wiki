@@ -8,17 +8,10 @@ This document provides a standardised document to insert events in a level based
 
 a) **EventTutorialStarted** :  When the intro tutorial starts (if any)
 
-JSON Example:
+DICT Example:
 ```ruby
 { 
-    "_id" : ObjectId("578e6d72b34b99040249f36c"), 
-    "user" : ObjectId("578e53a0b34b990401673bb6"), 
-    "session" : ObjectId("578e6d5eb34b99040249f36b"), 
-    "event" : "EventTutorialStarted", 
-    "project" : NumberInt(4), 
-    "platform" : NumberInt(2), 
-    "created_ts" : NumberInt(1468951922), 
-    
+    "event" : "EventTutorialStarted",     
 }
 ```
 
@@ -34,13 +27,8 @@ a) **EventScreenSelected** :  When the user selects a certain screen on the game
 
 ```ruby
 { 
-    "_id" : ObjectId("578e75acb34b990401673bc3"), 
-    "user" : ObjectId("578e53a0b34b990401673bb6"), 
-    "session" : ObjectId("578e758ab34b99040249f36e"), 
+   
     "event" : "EventScreenSelected", 
-    "project" : NumberInt(4), 
-    "platform" : NumberInt(2), 
-    "created_ts" : NumberInt(1468954028), 
     "data" : {
         "ParameterScreenName" : "TheJungle", 
         "ParameterLevel" : NumberInt(1)
@@ -55,7 +43,10 @@ a) **EventScreenSelected** :  When the user selects a certain screen on the game
 a) EventLevelStart: When a player starts a level.
 
 ```ruby
-
+    "event" : "EventLevelStart", 
+    "data" : {
+        "Action" : "Start", 
+        "Level" : NumberInt(16)
 ```
 
 b) EventLevelFinish: When a player finishes a level.
