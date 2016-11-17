@@ -107,8 +107,7 @@ b) EventStoreItemSelect : When the user selects an item in the Store
 {
     "event" : "EventStoreItemSelect", 
     "ParameterItemName" : 9.99, 
-    
-    "CustomData" : {"itemStoreSelected" :"GoldCoins","itemStorePurchaseSelected" :10000}
+    "CustomData" : {"itemStoreSelected" :"Gems","itemStorePurchaseSelected" :10000}
 
 }
 ```
