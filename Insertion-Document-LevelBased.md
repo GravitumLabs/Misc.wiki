@@ -107,7 +107,7 @@ customData.Add("Shields" : 47);
 
 //Event Data with the standard ParameterScreenName as the the event
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add( "ParameterScreenName" : "Screen 1");
+eventData.Add("ParameterScreenName":"Screen 1");
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
@@ -136,7 +136,7 @@ customData.Add("Shields" : 47);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add( "ParameterLevel" : 2);
+eventData.Add("ParameterLevel" : 2);
 eventData.Add("ParameterSubLevel" : 4);
 eventData.Add("ParameterScore" : 110);
 
@@ -192,7 +192,7 @@ customData.Add("Shields" : 47);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add( "ParameterLevel" : 2);
+eventData.Add("ParameterLevel" : 2);
 eventData.Add("ParameterSubLevel" : 4);
 eventData.Add("ParameterScore" : 110);
 
@@ -218,6 +218,7 @@ customData.Add ("custom_int_data", 10101);
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add("ParameterAchievmentID" : "Special Axe");
+
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
@@ -245,8 +246,8 @@ customData.Add ("itemPurchaseQuantity" :200);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add( "ParameterValue" : 9.99);
-eventData.Add("ParameterCurrency":"USD");
+eventData.Add("ParameterValue" : 9.99);
+eventData.Add("ParameterCurrency" : "USD");
 
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
@@ -275,8 +276,8 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add( "itemEarnt" :"Gems");
-eventData.Add("itemEarntQuantity" :20);
+eventData.Add( "itemEarnt" : "Gems");
+eventData.Add("itemEarntQuantity" : 20);
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
@@ -319,8 +320,8 @@ b) StoreItemSelect : When the user selects an item in the Store
  
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("itemStoreSelected" :"Gems");
-customData.Add ("itemStorePurchaseSelected" :10000);   
+customData.Add ("itemStoreSelected" : "Gems");
+customData.Add ("itemStorePurchaseSelected" : 10000);   
 
 
 //This event has 1 standard Gravitum Params
@@ -366,7 +367,7 @@ b) SocialShare: When the player shares game play info
 { 
    //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("SocialShareEvent" :"LevelUnlock");
+customData.Add ("SocialShareEvent" : "LevelUnlock");
  
 
 //This event has 1 standard Gravitum Params
