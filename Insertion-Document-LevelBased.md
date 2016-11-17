@@ -8,11 +8,16 @@ This document provides a standardised document to insert events in a level based
 
 a) **EventTutorialStarted** :  When the intro tutorial starts (if any)
 
-DICT Example:
+C# Example:
+
 ```ruby
 { 
-    "event" : "EventTutorialStarted",     
-}
+    //Custom Data Dict
+  Dictionary<string, object> customData = new Dictionary<string, object> ();
+  customData.Add("TutorialType","IntroGame");
+  Gravitum.Analytics.SendEvent ("EventTutorialStarted", customData);
+} 
+
 ```
 
 b) **EventTutorialSkipped** :  When the intro tutorial skipped (if any)
