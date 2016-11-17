@@ -27,7 +27,7 @@ The rest of this document lists pre-defined documents in Gravitum for recording 
 **1.** Game Tutorial
 ------
 
-a) **EventTutorialStarted** :  When the intro tutorial starts (if any)
+a) **TutorialStarted** :  When the intro tutorial starts (if any)
 
 C# Example:
 
@@ -49,7 +49,7 @@ Gravitum.Analytics.SendEvent ("TutorialStarted", eventData);
 
 ```
 
-b) **EventTutorialSkipped** :  When the intro tutorial skipped (if any)
+b) **TutorialSkipped** :  When the intro tutorial skipped (if any)
 ```cs
 {
 //Create a Dictionary to hold your custom data
@@ -69,7 +69,7 @@ Gravitum.Analytics.SendEvent ("TutorialSkipped", eventData);
 ```
 
 
-c) **EventTutorialComplete** : When the intro tutorial is finished
+c) **TutorialComplete** : When the intro tutorial is finished
 
 ```cs
 {
@@ -93,7 +93,7 @@ Gravitum.Analytics.SendEvent ("TutorialComplete", eventData);
 **2.** Game Navigation
 ------
 
-a) **EventScreenSelected** :  When the player navigates to a particular screen in the game.
+a) **ScreenSelected** :  When the player navigates to a particular screen in the game.
 
 ```cs
 { 
@@ -121,7 +121,7 @@ Gravitum.Analytics.SendEvent ("ScreenSelected", eventData);
 **3.** Game Play Progression
 ------
 
-a) EventLevelStart: When a player starts a level.
+a) LevelStart: When a player starts a level.
 
 ```cs
 
@@ -149,7 +149,7 @@ Gravitum.Analytics.SendEvent ("LevelStart", eventData);
 
 ```
 
-b) EventLevelFinish: When a player finishes a level.
+b) LevelFinish: When a player finishes a level.
 
 ```cs
 
@@ -177,7 +177,7 @@ Gravitum.Analytics.SendEvent ("LevelFinish", eventData);
 
 ```
 
-c) EventLevelFailed: When a player fails to finish a level.
+c) LevelFailed: When a player fails to finish a level.
 
 ```cs
 
@@ -205,7 +205,7 @@ Gravitum.Analytics.SendEvent ("ELevelFailed", eventData);
 
 ```
 
-d) EventAcheivement: When an achievement is unlocked while playing the game.
+d) Acheivement: When an achievement is unlocked while playing the game.
 
 ```cs
 { 
@@ -230,7 +230,7 @@ Gravitum.Analytics.SendEvent ("Achievement", eventData);
 **4.** Virtual Currency
 ------
 
-a) EventSpendVirtualCurrency : When Virtual Currency is spent in the game
+a) SpentVirtualCurrency : When Virtual Currency is spent in the game
 
 ```cs
 { 
@@ -259,7 +259,7 @@ Gravitum.Analytics.SendEvent ("SpentVirtualCurrency" : eventData);
 
 ```
 
-b) EventEarnVirtualCurrency : When a virtual currency is earned
+b) EarntVirtualCurrency : When a virtual currency is earned
 
 
 ```cs
