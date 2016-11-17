@@ -28,16 +28,16 @@ c) **EventTutorialComplete** : When the intro tutorial is finished
 **2.** Game Navigation
 ------
 
-a) **EventScreenSelected** :  When the user selects a certain screen on the game screen.
+a) **EventScreenSelected** :  When the player navigates to a particular screen in the game.
 
+Dict Example:
 ```ruby
 { 
    
     "event" : "EventScreenSelected", 
-    "data" : {
-        "ParameterScreenName" : "TheJungle", 
-        "ParameterLevel" : NumberInt(1)
-    }
+    "ParameterScreenName" : "Screen A"
+    "CustomData" : {"numFailiures" : 1,"Health" : 40,"Shields" : 45.5}
+    
 }
 
 ```
@@ -48,10 +48,12 @@ a) **EventScreenSelected** :  When the user selects a certain screen on the game
 a) EventLevelStart: When a player starts a level.
 
 ```ruby
+{
     "event" : "EventLevelStart", 
-    "data" : {
-        "Action" : "Start", 
-        "Level" : NumberInt(16)
+    "ParameterLevel" : 1,"ParameterSubLevel" : 4,"ParameterScore" : 110,
+    "CustomData" : {"numFailiures" : 1,"Health" : 98.5,"Shields" : 97.5}
+
+}
 ```
 
 b) EventLevelFinish: When a player finishes a level.
@@ -64,12 +66,30 @@ d) EventAcheivement: When an achievement is unlocked while playing the game.
 { 
    
     "event" : "EventAchievement", 
-    "data" : {
-        "ParameterAchievmentID" : "Special Axe", 
-        "ParameterLevel" : NumberInt(1)
-    }
+    "ParameterAchievmentID" : "Special Axe", 
+    "CustomData" : {"numLives" : 3,"Health" : 98.5,"Swords" : 2}
+    
+}
+
+```
+
+**2.** Vitual Currency
+------
+
+a) EventSpendVirtualCurrency : When Virtual Currency is spent in the game
+
+```ruby
+
+{ 
+   
+    "event" : "EventSpendVirtualCurrency", 
+    "ParameterValue" : 9.99, 
+    "ParameterCurrency":"USD",
+    "CustomData" : {"itemPurchased" :"GoldCoins","itemPurchaseQuantity" :200}
+    
 }
 
 ```
 
 
+b) EventEarnVirtualCurrency : When a virtual currency is earned
