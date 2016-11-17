@@ -260,7 +260,7 @@ Gravitum.Analytics.SendEvent ("SpentVirtualCurrency" : eventData);
 
 ```
 
-b) EarntVirtualCurrency : When a virtual currency is earned
+b) EarnedVirtualCurrency : When a virtual currency is earned
 
 
 ```cs
@@ -276,13 +276,13 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add( "itemEarnt" : "Gems");
-eventData.Add("itemEarntQuantity" : 20);
+eventData.Add( "itemEarned" : "Gems");
+eventData.Add("itemEarnedQuantity" : 20);
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EarntVirtualCurrency" : eventData);
+Gravitum.Analytics.SendEvent ("EarnedVirtualCurrency" : eventData);
 
 }
 
