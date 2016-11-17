@@ -239,15 +239,15 @@ a) SpentVirtualCurrency : When Virtual Currency is spent in the game
 
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("itemPurchased" :"GoldCoins");
-customData.Add ("itemPurchaseQuantity" :200);  
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);
 
 
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterValue" : 9.99);
-eventData.Add("ParameterCurrency" : "USD");
+eventData.Add("ParameterValue" : 200);
+eventData.Add("ParameterCurrency" : "Gold Coins");
 
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
@@ -276,8 +276,8 @@ customData.Add ("custom_int_data", 10101);
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add( "itemEarned" : "Gems");
-eventData.Add("itemEarnedQuantity" : 20);
+eventData.Add( "ParameterCurrency" : "Gems");
+eventData.Add("ParameterValue" : 20);
 
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
@@ -320,8 +320,8 @@ b) StoreItemSelect : When the user selects an item in the Store
  
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("itemStoreSelected" : "Gems");
-customData.Add ("itemStorePurchaseSelected" : 10000);   
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);     
 
 
 //This event has 1 standard Gravitum Params
