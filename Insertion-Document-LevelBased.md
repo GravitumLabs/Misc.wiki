@@ -100,7 +100,7 @@ a) **ScreenSelected** :  When the player navigates to a particular screen in the
    
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("numFailiures" : 1);
+customData.Add ("numFailures" : 1);
 customData.Add ("Health" : 40);  
 customData.Add("Shields" : 47); 
 
@@ -129,7 +129,7 @@ a) LevelStart: When a player starts a level.
 
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("numFailiures" : 1);
+customData.Add ("numFailures" : 1);
 customData.Add ("Health" : 40);  
 customData.Add("Shields" : 47); 
 
@@ -157,7 +157,7 @@ b) LevelFinish: When a player finishes a level.
 
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("numFailiures" : 1);
+customData.Add ("numFailures" : 1);
 customData.Add ("Health" : 40);  
 customData.Add("Shields" : 47); 
 
@@ -185,7 +185,7 @@ c) LevelFailed: When a player fails to finish a level.
 
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("numFailiures" : 1);
+customData.Add ("numFailures" : 1);
 customData.Add ("Health" : 40);  
 customData.Add("Shields" : 47); 
 
