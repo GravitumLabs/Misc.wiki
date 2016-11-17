@@ -1,6 +1,4 @@
-### **Events Insertion Document**
-
-This document provides a standardizes how you should record events and parameters in a level based game. You are _strongly advised_ to use standard events and corresponding syntax to record player behavior in your game.
+This document provides a standardizes how you should record events and parameters in a level based game. You are **_strongly advised_** to use standard events and corresponding syntax to record player behavior in your game.
 
 ## Format
 The standard means of recording an event is by creating a dictionary and then calling the appropriate SendEvent function. The following is a C# example for sending an event with embedded custom data.
