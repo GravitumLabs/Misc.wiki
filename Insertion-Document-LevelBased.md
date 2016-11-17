@@ -9,7 +9,7 @@ customData.Add ("custom_string_data", "string_data");
 customData.Add ("custom_int_data", 10101);
 
 
-//Event Dictionary containing three standard Gravitum Paramters and the embedded customData
+//This event has no standard Gravitum Params. Only custom data if you choose to send any.
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add("ParameterLevel”,3);
 eventData.Add("ParameterSubLevel”,”Roses”); 
