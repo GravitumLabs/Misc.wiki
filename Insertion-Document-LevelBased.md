@@ -31,12 +31,19 @@ a) **EventTutorialStarted** :  When the intro tutorial starts (if any)
 
 C# Example:
 
-```ruby
-{ 
-    //Custom Data Dict
-  Dictionary<string, object> customData = new Dictionary<string, object> ();
-  customData.Add("TutorialType","IntroGame");
-  Gravitum.Analytics.SendEvent ("EventTutorialStarted", customData);
+```cs
+{
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);   
+
+//Event Dictionary containing three standard Gravitum Paramters and the embedded customData
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add("CustomData",customData); //Add Custom data Dict    
+
+//Record the event
+Gravitum.Analytics.SendEvent ("EventTutorialStarted", eventData);
 } 
 
 ```
