@@ -12,9 +12,9 @@ customData.Add ("custom_int_data", 10101);
 //Event Dictionary containing three standard Gravitum Paramters and the embedded customData
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add("ParameterLevel”,3);
-eventData.Add("ParameterSubLevel”,”Roses”); 
-eventData.Add("ParameterScore”,10456); 		
-eventData.Add("CustomData",customData); //Add Custom data Dict 	
+eventData.Add("ParameterSubLevel”,”Roses”);
+eventData.Add("ParameterScore”,10456);	
+eventData.Add("CustomData",customData); //Add Custom data Dict
 
 //Record the event
 Gravitum.Analytics.SendEvent ("EventLevelFail", eventData);
@@ -50,8 +50,44 @@ Gravitum.Analytics.SendEvent ("EventTutorialStarted", eventData);
 ```
 
 b) **EventTutorialSkipped** :  When the intro tutorial skipped (if any)
+```cs
+{
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);   
+
+
+//This event has no standard Gravitum Params. Only custom data if you choose to send any.
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add("CustomData",customData); //Add Custom data Dict    
+
+//Record the event
+Gravitum.Analytics.SendEvent ("EventTutorialSkipped", eventData);
+} 
+
+```
+
 
 c) **EventTutorialComplete** : When the intro tutorial is finished
+
+```cs
+{
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);   
+
+
+//This event has no standard Gravitum Params. Only custom data if you choose to send any.
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add("CustomData",customData); //Add Custom data Dict    
+
+//Record the event
+Gravitum.Analytics.SendEvent ("EventTutorialComplete", eventData);
+} 
+
+```
 
 
 **2.** Game Navigation
@@ -59,14 +95,24 @@ c) **EventTutorialComplete** : When the intro tutorial is finished
 
 a) **EventScreenSelected** :  When the player navigates to a particular screen in the game.
 
-Dict Example:
-```ruby
+```cs
 { 
    
-    "event" : "EventScreenSelected", 
-    "ParameterScreenName" : "Screen A"
-    "CustomData" : {"numFailiures" : 1,"Health" : 40,"Shields" : 45.5}
-    
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("numFailiures" : 1);
+customData.Add ("Health" : 40);  
+customData.Add("Shields" : 47); 
+
+
+//This event has no standard Gravitum Params. Only custom data if you choose to send any.
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add( "ParameterScreenName" : "Screen 1");
+eventData.Add("CustomData",customData); //Add Custom data Dict 
+
+//Record the event
+Gravitum.Analytics.SendEvent ("EventScreenSelected", eventData);
+
 }
 
 ```
@@ -76,7 +122,7 @@ Dict Example:
 
 a) EventLevelStart: When a player starts a level.
 
-```ruby
+```cs
 {
     "event" : "EventLevelStart", 
     "ParameterLevel" : 1,"ParameterSubLevel" : 4,"ParameterScore" : 110,
@@ -91,7 +137,7 @@ c) EventLevelFailed: When a player fails to finish a level.
 
 d) EventAcheivement: When an achievement is unlocked while playing the game.
 
-```ruby
+```cs
 { 
    
     "event" : "EventAchievement", 
@@ -107,8 +153,7 @@ d) EventAcheivement: When an achievement is unlocked while playing the game.
 
 a) EventSpendVirtualCurrency : When Virtual Currency is spent in the game
 
-```ruby
-
+```cs
 { 
    
     "event" : "EventSpendVirtualCurrency", 
@@ -131,7 +176,7 @@ a) EventStoreSelect : Store is opened
 
 b) EventStoreItemSelect : When the user selects an item in the Store
 
-```ruby
+```cs
 
 {
     "event" : "EventStoreItemSelect", 
@@ -154,7 +199,7 @@ a) SocialLogin: When the player logs in
 
 b) SocialShare: When the player shares game play info
 
-```ruby
+```cs
 { 
    
     "event" : "SocialShare", 
