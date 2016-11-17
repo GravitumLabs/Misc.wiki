@@ -100,9 +100,8 @@ a) **ScreenSelected** :  When the player navigates to a particular screen in the
    
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("numFailures" : 1);
-customData.Add ("Health" : 40);  
-customData.Add("Shields" : 47); 
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);
 
 
 //Event Data with the standard ParameterScreenName as the the event
@@ -129,9 +128,8 @@ a) LevelStart: When a player starts a level.
 
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("numFailures" : 1);
-customData.Add ("Health" : 40);  
-customData.Add("Shields" : 47); 
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);
 
 
 //Event Data with different standard events
@@ -157,9 +155,8 @@ b) LevelFinish: When a player finishes a level.
 
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("numFailures" : 1);
-customData.Add ("Health" : 40);  
-customData.Add("Shields" : 47); 
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);
 
 
 //Event Data with different standard events
@@ -185,9 +182,8 @@ c) LevelFailed: When a player fails to finish a level.
 
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("numFailures" : 1);
-customData.Add ("Health" : 40);  
-customData.Add("Shields" : 47); 
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);
 
 
 //Event Data with different standard events
@@ -199,7 +195,7 @@ eventData.Add("ParameterScore" : 110);
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("ELevelFailed", eventData);
+Gravitum.Analytics.SendEvent ("LevelFailed", eventData);
 
 }
 
