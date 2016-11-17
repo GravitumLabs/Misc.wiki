@@ -212,12 +212,12 @@ d) EventAcheivement: When an achievement is unlocked while playing the game.
   
 //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("ParameterAchievmentID" : "Special Axe");
-
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);   
 
 //Event Data with different standard events
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-
+eventData.Add("ParameterAchievmentID" : "Special Axe");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
