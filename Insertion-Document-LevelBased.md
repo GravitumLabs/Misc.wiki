@@ -352,7 +352,7 @@ customData.Add ("custom_int_data", 10101);
 
 //This event has 1 standard Gravitum Params
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterSocialNetwork" : "Facebook");
+eventData.Add("ParameterSocialNetwork" : "Facebook/Twitter/etc");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
@@ -367,12 +367,13 @@ b) SocialShare: When the player shares game play info
 { 
    //Create a Dictionary to hold your custom data
 Dictionary<string, object> customData = new Dictionary<string, object> ();
-customData.Add ("SocialShareEvent" : "LevelUnlock");
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);  
  
 
 //This event has 1 standard Gravitum Params
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterSocialNetwork" : "Facebook");
+eventData.Add("ParameterSocialNetwork" : "Facebook/Twitter/etc");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
