@@ -55,4 +55,16 @@ c) EventLevelFailed: When a player fails to finish a level.
 
 d) EventAcheivement: When an achievement is unlocked while playing the game.
 
+```ruby
+{ 
+   
+    "event" : "EventAchievement", 
+    "data" : {
+        "ParameterAchievmentID" : "Special Axe", 
+        "ParameterLevel" : NumberInt(1)
+    }
+}
+
+```
+
 
