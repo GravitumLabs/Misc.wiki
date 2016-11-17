@@ -308,7 +308,7 @@ Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("StoreSelect" : eventData);
+Gravitum.Analytics.SendEvent ("StoreSelect" , eventData);
 
 ```
 
@@ -330,7 +330,7 @@ eventData.Add("ParameterItemName" : "10k Pack");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("StoreItemSelect" : eventData);
+Gravitum.Analytics.SendEvent ("StoreItemSelect" , eventData);
 
 
 
@@ -356,7 +356,7 @@ eventData.Add("ParameterSocialNetwork" : "Facebook/Twitter/etc");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("SocialLogin" : eventData);
+Gravitum.Analytics.SendEvent ("SocialLogin" , eventData);
 
 
 ```
@@ -377,7 +377,7 @@ eventData.Add("ParameterSocialNetwork" : "Facebook/Twitter/etc");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("SocialShare" : eventData);
+Gravitum.Analytics.SendEvent ("SocialShare" , eventData);
 
   
 }
@@ -400,7 +400,7 @@ eventData.Add("ParameterSocialNetwork" : "Facebook/Twitter/etc");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("SocialLogout" : eventData);
+Gravitum.Analytics.SendEvent ("SocialLogout", eventData);
 
 
 ```
