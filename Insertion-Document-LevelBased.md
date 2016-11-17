@@ -1,7 +1,9 @@
 ### **Events Insertion Document**
 
-This document provides a standardised document to insert events in a level based game.
+This document provides a standardized document to insert events in a level based game.
 
+**Format**
+The standard means of recording an event is by creating a dictionary and then calling the appropriate SendEvent function.
 
 **1.** Game Tutorial
 ------
