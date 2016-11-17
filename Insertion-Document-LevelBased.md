@@ -1,9 +1,28 @@
 ### **Events Insertion Document**
 
-This document provides a standardized document to insert events in a level based game.
+This document provides a standardizes how you should record events and parameters in a level based game.
 
-**Format**
-The standard means of recording an event is by creating a dictionary and then calling the appropriate SendEvent function.
+## Format
+The standard means of recording an event is by creating a dictionary and then calling the appropriate SendEvent function. The following is a C# example for sending an event with embedded custom data.
+```cs
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("custom_string_data", "string_data");
+customData.Add ("custom_int_data", 10101);
+
+
+//Event Dictionary containing three standard Gravitum Paramters and the embedded customData
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add("ParameterLevel”,3);
+eventData.Add("ParameterSubLevel”,”Roses”); 
+eventData.Add("ParameterScore”,10456); 		
+eventData.Add("CustomData",customData); //Add Custom data Dict 	
+
+//Record the event
+Gravitum.Analytics.SendEvent ("EventLevelFail", eventData);
+```
+
+
 
 **1.** Game Tutorial
 ------
