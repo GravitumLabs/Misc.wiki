@@ -17,7 +17,7 @@ eventData.Add("ParameterScore”,10456);
 eventData.Add("CustomData",customData); //Add Custom data Dict
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventLevelFail", eventData);
+Gravitum.Analytics.SendEvent ("LevelFail", eventData);
 ```
 
 # Pre-Defined Events
@@ -44,7 +44,7 @@ Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add("CustomData",customData); //Add Custom data Dict
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventTutorialStarted", eventData);
+Gravitum.Analytics.SendEvent ("TutorialStarted", eventData);
 } 
 
 ```
@@ -63,7 +63,7 @@ Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add("CustomData",customData); //Add Custom data Dict
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventTutorialSkipped", eventData);
+Gravitum.Analytics.SendEvent ("TutorialSkipped", eventData);
 } 
 
 ```
@@ -84,7 +84,7 @@ Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventTutorialComplete", eventData);
+Gravitum.Analytics.SendEvent ("TutorialComplete", eventData);
 } 
 
 ```
@@ -112,7 +112,7 @@ eventData.Add( "ParameterScreenName" : "Screen 1");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventScreenSelected", eventData);
+Gravitum.Analytics.SendEvent ("ScreenSelected", eventData);
 
 }
 
@@ -143,7 +143,7 @@ eventData.Add("ParameterScore" : 110);
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventLevelStart", eventData);
+Gravitum.Analytics.SendEvent ("LevelStart", eventData);
 
 }
 
@@ -171,7 +171,7 @@ eventData.Add("ParameterScore" : 230);
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventLevelFinish", eventData);
+Gravitum.Analytics.SendEvent ("LevelFinish", eventData);
 
 }
 
@@ -199,7 +199,7 @@ eventData.Add("ParameterScore" : 110);
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventLevelFailed", eventData);
+Gravitum.Analytics.SendEvent ("ELevelFailed", eventData);
 
 }
 
@@ -221,7 +221,7 @@ eventData.Add("ParameterAchievmentID" : "Special Axe");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventAchievement", eventData);
+Gravitum.Analytics.SendEvent ("Achievement", eventData);
 
 }
 
@@ -252,7 +252,7 @@ eventData.Add("ParameterCurrency":"USD");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventSpendVirtualCurrency" : eventData);
+Gravitum.Analytics.SendEvent ("SpentVirtualCurrency" : eventData);
 
 
 }
@@ -281,7 +281,7 @@ eventData.Add("itemEarntQuantity" :20);
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventEarnVirtualCurrency" : eventData);
+Gravitum.Analytics.SendEvent ("EarntVirtualCurrency" : eventData);
 
 }
 
@@ -291,7 +291,7 @@ Gravitum.Analytics.SendEvent ("EventEarnVirtualCurrency" : eventData);
 **5.** Store
 ------
 
-a) EventStoreSelect : Store is opened
+a) StoreSelect : Store is opened
 
 ```cs
 
@@ -307,11 +307,11 @@ Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventStoreSelect" : eventData);
+Gravitum.Analytics.SendEvent ("StoreSelect" : eventData);
 
 ```
 
-b) EventStoreItemSelect : When the user selects an item in the Store
+b) StoreItemSelect : When the user selects an item in the Store
 
 ```cs
 
@@ -329,7 +329,7 @@ eventData.Add("ParameterItemName" : "10k Pack");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("EventStoreSelect" : eventData);
+Gravitum.Analytics.SendEvent ("StoreItemSelect" : eventData);
 
 
 
