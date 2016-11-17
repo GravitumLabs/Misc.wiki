@@ -292,7 +292,7 @@ Gravitum.Analytics.SendEvent ("EarnedVirtualCurrency" : eventData);
 **5.** Store
 ------
 
-a) StoreSelect : Store is opened
+a) StoreOpened : Store is opened
 
 ```cs
 
@@ -308,7 +308,7 @@ Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
-Gravitum.Analytics.SendEvent ("StoreSelect" , eventData);
+Gravitum.Analytics.SendEvent ("StoreOpened" , eventData);
 
 ```
 
