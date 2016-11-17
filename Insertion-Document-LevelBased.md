@@ -41,7 +41,7 @@ customData.Add ("custom_int_data", 10101);
 
 //This event has no standard Gravitum Params. Only custom data if you choose to send any.
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("CustomData",customData); //Add Custom data Dict    
+eventData.Add("CustomData",customData); //Add Custom data Dict
 
 //Record the event
 Gravitum.Analytics.SendEvent ("EventTutorialStarted", eventData);
@@ -60,7 +60,7 @@ customData.Add ("custom_int_data", 10101);
 
 //This event has no standard Gravitum Params. Only custom data if you choose to send any.
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("CustomData",customData); //Add Custom data Dict    
+eventData.Add("CustomData",customData); //Add Custom data Dict
 
 //Record the event
 Gravitum.Analytics.SendEvent ("EventTutorialSkipped", eventData);
@@ -81,7 +81,7 @@ customData.Add ("custom_int_data", 10101);
 
 //This event has no standard Gravitum Params. Only custom data if you choose to send any.
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("CustomData",customData); //Add Custom data Dict    
+eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
 Gravitum.Analytics.SendEvent ("EventTutorialComplete", eventData);
@@ -105,9 +105,10 @@ customData.Add ("Health" : 40);
 customData.Add("Shields" : 47); 
 
 
-//This event has no standard Gravitum Params. Only custom data if you choose to send any.
+//Event Data with the standard ParameterScreenName as the the event
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
 eventData.Add( "ParameterScreenName" : "Screen 1");
+
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
@@ -123,32 +124,110 @@ Gravitum.Analytics.SendEvent ("EventScreenSelected", eventData);
 a) EventLevelStart: When a player starts a level.
 
 ```cs
-{
-    "event" : "EventLevelStart", 
-    "ParameterLevel" : 1,"ParameterSubLevel" : 4,"ParameterScore" : 110,
-    "CustomData" : {"numFailiures" : 1,"Health" : 98.5,"Shields" : 97.5}
+
+{ 
+
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("numFailiures" : 1);
+customData.Add ("Health" : 40);  
+customData.Add("Shields" : 47); 
+
+
+//Event Data with different standard events
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add( "ParameterLevel" : 2);
+eventData.Add("ParameterSubLevel" : 4);
+eventData.Add("ParameterScore" : 110);
+
+eventData.Add("CustomData",customData); //Add Custom data Dict 
+
+//Record the event
+Gravitum.Analytics.SendEvent ("EventLevelStart", eventData);
 
 }
+
 ```
 
 b) EventLevelFinish: When a player finishes a level.
 
+```cs
+
+{ 
+
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("numFailiures" : 1);
+customData.Add ("Health" : 40);  
+customData.Add("Shields" : 47); 
+
+
+//Event Data with different standard events
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add( "ParameterLevel" : 3);
+eventData.Add("ParameterSubLevel" : 2);
+eventData.Add("ParameterScore" : 230);
+
+eventData.Add("CustomData",customData); //Add Custom data Dict 
+
+//Record the event
+Gravitum.Analytics.SendEvent ("EventLevelFinish", eventData);
+
+}
+
+```
+
 c) EventLevelFailed: When a player fails to finish a level.
+
+```cs
+
+{ 
+
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("numFailiures" : 1);
+customData.Add ("Health" : 40);  
+customData.Add("Shields" : 47); 
+
+
+//Event Data with different standard events
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add( "ParameterLevel" : 2);
+eventData.Add("ParameterSubLevel" : 4);
+eventData.Add("ParameterScore" : 110);
+
+eventData.Add("CustomData",customData); //Add Custom data Dict 
+
+//Record the event
+Gravitum.Analytics.SendEvent ("EventLevelFailed", eventData);
+
+}
+
+```
 
 d) EventAcheivement: When an achievement is unlocked while playing the game.
 
 ```cs
 { 
-   
-    "event" : "EventAchievement", 
-    "ParameterAchievmentID" : "Special Axe", 
-    "CustomData" : {"numLives" : 3,"Health" : 98.5,"Swords" : 2}
-    
+  
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("ParameterAchievmentID" : "Special Axe");
+
+
+//Event Data with different standard events
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add( "EventAchievement" : eventData);
+
+
+eventData.Add("CustomData",customData); //Add Custom data Dict 
+
+
 }
 
 ```
 
-**4.** Vitual Currency
+**4.** Virtual Currency
 ------
 
 a) EventSpendVirtualCurrency : When Virtual Currency is spent in the game
@@ -156,17 +235,50 @@ a) EventSpendVirtualCurrency : When Virtual Currency is spent in the game
 ```cs
 { 
    
-    "event" : "EventSpendVirtualCurrency", 
-    "ParameterValue" : 9.99, 
-    "ParameterCurrency":"USD",
-    "CustomData" : {"itemPurchased" :"GoldCoins","itemPurchaseQuantity" :200}
-    
+
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("itemPurchased" :"GoldCoins");
+customData.Add ("itemPurchaseQuantity" :200);  
+
+
+
+//Event Data with different standard events
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add( "EventSpendVirtualCurrency" : eventData);
+eventData.Add( "ParameterValue" : 9.99);
+eventData.Add("ParameterCurrency":"USD");
+
+
+eventData.Add("CustomData",customData); //Add Custom data Dict 
+
 }
 
 ```
 
 b) EventEarnVirtualCurrency : When a virtual currency is earned
 
+
+```cs
+{ 
+   
+
+//Create a Dictionary to hold your custom data
+Dictionary<string, object> customData = new Dictionary<string, object> ();
+customData.Add ("itemEarnt" :"Gems");
+customData.Add ("itemEarntQuantity" :20);  
+
+
+
+//Event Data with different standard events
+Dictionary<string, object> eventData = new Dictionary<string, object> ();
+eventData.Add( "EventEarnVirtualCurrency" : eventData);
+
+eventData.Add("CustomData",customData); //Add Custom data Dict 
+
+}
+
+```
 
 
 **5.** Store
