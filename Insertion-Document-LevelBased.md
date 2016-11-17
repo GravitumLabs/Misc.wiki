@@ -42,7 +42,7 @@ Dict Example:
 
 ```
 
-**2.** Game Play Progression
+**3.** Game Play Progression
 ------
 
 a) EventLevelStart: When a player starts a level.
@@ -73,7 +73,7 @@ d) EventAcheivement: When an achievement is unlocked while playing the game.
 
 ```
 
-**2.** Vitual Currency
+**4.** Vitual Currency
 ------
 
 a) EventSpendVirtualCurrency : When Virtual Currency is spent in the game
@@ -91,5 +91,52 @@ a) EventSpendVirtualCurrency : When Virtual Currency is spent in the game
 
 ```
 
-
 b) EventEarnVirtualCurrency : When a virtual currency is earned
+
+
+
+**5.** Store
+------
+
+a) EventStoreSelect : Store is opened
+
+b) EventStoreItemSelect : When the user selects an item in the Store
+
+```ruby
+
+{
+    "event" : "EventStoreItemSelect", 
+    "ParameterItemName" : 9.99, 
+    
+    "CustomData" : {"itemStoreSelected" :"GoldCoins","itemStorePurchaseSelected" :10000}
+
+}
+```
+
+
+
+
+
+
+
+**6.** Social
+------
+
+a) SocialLogin: When the player logs in
+
+b) SocialShare: When the player shares game play info
+
+```ruby
+{ 
+   
+    "event" : "SocialShare", 
+    "ParameterSocialNetwork" : "Facebook", 
+    "CustomData" : {"SocialShareEvent" :"LevelUnlock"}
+    
+}
+
+```
+
+c) SocialLogout : When the player logs out
+
+
