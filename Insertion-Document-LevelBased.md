@@ -395,7 +395,7 @@ customData.Add ("custom_int_data", 10101);
 
 //This event has 1 standard Gravitum Params
 Dictionary<string, object> eventData = new Dictionary<string, object> ();
-eventData.Add("ParameterSocialNetwork" : "Facebook");
+eventData.Add("ParameterSocialNetwork" : "Facebook/Twitter/etc");
 eventData.Add("CustomData",customData); //Add Custom data Dict 
 
 //Record the event
